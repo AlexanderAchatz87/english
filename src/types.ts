@@ -117,6 +117,10 @@ export interface Schreibaufgabe {
   formulierungshilfen: { titel: string; beispiele: string[] }[];
   /** Textsortenspezifische Kriterien für den KI-Prompt. */
   kriterien: string[];
+  /** Pitch: Aufnahme im Browser (Audio/Video) mit Zeitlimit und Selbstcheck. */
+  aufnahme?: { sekunden: number; kriterien: [string, string][] };
+  /** Werbespot-Analyse: Link zu einem YouTube-Video einbetten (Vorschläge optional). */
+  video?: { vorschlaege?: { titel: string; url: string }[] };
 }
 
 /** Gespeichertes KI-Feedback (selbst eingetragen). */

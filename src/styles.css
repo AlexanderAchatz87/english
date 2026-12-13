@@ -420,3 +420,23 @@ a { color: var(--akzent); }
   .grid-spalte { display: block; }
   .grid-zelle.vorgabe .grid-spalte { margin-bottom: 2px; }
 }
+
+/* Video and recorder */
+.video-rahmen { position: relative; aspect-ratio: 16 / 9; margin: 12px 0; border-radius: 12px; overflow: hidden; background: #000; }
+.video-rahmen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-wahl p:first-child { margin-top: 0; }
+.video-wahl .knopf-gruppe { margin-top: 10px; }
+.rekorder { margin: 18px 0; padding: 16px 20px; border-radius: 14px; border: 1px solid var(--linie); background: var(--flaeche); box-shadow: var(--schatten); }
+.rekorder h3 { margin: 0 0 6px; }
+.rekorder-video { display: block; width: 100%; max-height: 360px; margin: 12px 0; border-radius: 12px; background: #000; }
+.rekorder audio { width: 100%; margin: 12px 0 4px; }
+.rekorder-uhr { margin: 10px 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.rekorder-uhr.knapp { color: var(--schlecht); }
+.rekorder-uhr .balken { margin-top: 6px; }
+.rec-punkt { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--schlecht); animation: blinken 1s infinite; }
+@keyframes blinken { 50% { opacity: .2; } }
+.knopf-reihe.links { justify-content: flex-start; }
+.selbstcheck { display: grid; gap: 10px; margin: 8px 0; }
+.selbstcheck-zeile { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 8px; border-bottom: 1px solid var(--linie); }
+.sterne { display: flex; gap: 4px; }
+.sterne .chip-knopf { min-width: 36px; padding: 4px 8px; }

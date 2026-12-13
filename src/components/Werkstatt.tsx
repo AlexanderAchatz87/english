@@ -8,6 +8,7 @@ import { kiPrompt, ergebnisLesen, STUFEN, DIMENSIONEN, VARIANTEN, type Variante 
 import { ERLAUBT, dateiLesen } from '../lib/upload';
 import { gehe } from '../lib/route';
 import { uhr } from './aufgaben/Ablauf';
+import { Rekorder, VideoWahl } from './Medien';
 
 /** Page "Writing lab": overview or a single task. */
 export function Werkstatt({ id }: { id?: string }) {
@@ -60,7 +61,7 @@ function Uebersicht() {
   );
 }
 
-interface Entwurf { text: string; variante: Variante; start?: number; abgegeben?: boolean; pruefung: boolean; datei?: string }
+interface Entwurf { text: string; variante: Variante; start?: number; abgegeben?: boolean; pruefung: boolean; datei?: string; video?: string }
 const entwurfLeer = (): Entwurf => ({ text: '', variante: 'auto', pruefung: false });
 
 function useEntwurf(id: string): [Entwurf, (f: (e: Entwurf) => Entwurf) => void] {
@@ -151,6 +152,7 @@ export function Schreibaufgabe({ a, onPrompt }: { a: Aufgabe; onPrompt?: () => v
                   {Object.entries(VARIANTEN).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
                 </select>
               </label>
+              {a.video && <VideoWahl url={e.video} vorschlaege={a.video.vorschlaege} onUrl={(video) => setE((x) => ({ ...x, video }))} />}
               <Hochladen gesperrt={gesperrt} datei={e.datei} onText={(text, datei) => setE((x) => ({ ...x, text, datei }))} hatText={!!e.text.trim()} />
               <textarea
                 className="schreibfeld" value={e.text} readOnly={gesperrt} lang={e.variante === 'british' ? 'en-GB' : e.variante === 'american' ? 'en-US' : 'en'}
@@ -161,6 +163,7 @@ export function Schreibaufgabe({ a, onPrompt }: { a: Aufgabe; onPrompt?: () => v
               <Wortzaehler woerter={woerter} bereich={a.woerter} absaetze={e.text.split(/\n\s*\n/).filter((x) => x.trim()).length} />
               <p className="hinweis-text">The spellchecker is switched off so that you find your own mistakes. Your draft is saved automatically on this device.</p>
               {hilfen && <Checkliste a={a} />}
+              {a.aufnahme && <Rekorder sekunden={a.aufnahme.sekunden} kriterien={a.aufnahme.kriterien} />}
               <div className="knopf-reihe">
                 {laeuft && <button className="knopf" onClick={abgeben}>Hand in</button>}
                 <button className="knopf primaer" onClick={() => setReiter('feedback')}>Continue to AI feedback</button>
@@ -287,7 +290,7 @@ async function kopieren(text: string): Promise<boolean> {
 function KiFeedback({ a, e, woerter, onPrompt }: { a: Aufgabe; e: Entwurf; woerter: number; onPrompt?: () => void }) {
   const { stand, feedbackSpeichern, feedbackLoeschen } = useFortschritt();
   const [kopiert, setKopiert] = useState<null | 'ok' | 'fehler'>(null);
-  const prompt = useMemo(() => kiPrompt(a, { text: e.text, variante: e.variante, pruefungsmodus: e.pruefung, minuten: a.minuten }), [a, e.text, e.variante, e.pruefung]);
+  const prompt = useMemo(() => kiPrompt(a, { text: e.text, variante: e.variante, pruefungsmodus: e.pruefung, minuten: a.minuten, video: e.video }), [a, e.text, e.variante, e.pruefung, e.video]);
   const zuKurz = woerter < 40;
   const verlauf = stand.f[a.id] ?? [];
 

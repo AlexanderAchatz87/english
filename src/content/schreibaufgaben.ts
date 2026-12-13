@@ -1,4 +1,9 @@
 import type { Schreibaufgabe } from '../types';
+import { processAufgabe } from './passive';
+import { pitchAufgabe } from './pitch';
+import { swotAufgabe } from './swot';
+import { mixAufgabe } from './marketingmix';
+import { surveyAufgabe } from './survey';
 
 // Writing tasks for the writing lab. Companies, people and figures are fictional.
 
@@ -72,6 +77,7 @@ export const SCHREIBAUFGABEN: Schreibaufgabe[] = [
       'Neutral to semi-formal, polite tone suitable for writing to a manager; concise and reader-friendly.',
     ],
   },
+  processAufgabe, pitchAufgabe, swotAufgabe, mixAufgabe, surveyAufgabe,
 ];
 
 export const schreibaufgabe = (id: string) => SCHREIBAUFGABEN.find((a) => a.id === id);

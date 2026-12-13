@@ -53,7 +53,7 @@ Rate each of the four criteria with one band: below B1 · B1 · B2 · C1 · C2.
 - V = vocabulary (wrong word, false friends, wrong collocation, German interference, e.g. "*make a photo", "*until now we have" for "so far")
 - St = style & register (too informal/too stiff, unclear sentences, repetition, overlong sentences)`;
 
-export interface PromptOptionen { text: string; variante: Variante; pruefungsmodus: boolean; minuten?: number }
+export interface PromptOptionen { text: string; variante: Variante; pruefungsmodus: boolean; minuten?: number; video?: string }
 
 const VARIANTE_REGEL: Record<Variante, string> = {
   auto: 'Both British and American English are accepted. Determine which variety I use (from spelling and vocabulary) and tell me. Every word that does not match this variety counts as a spelling (Sp) or vocabulary (V) error – mixing the two varieties is NOT accepted.',
@@ -81,6 +81,9 @@ Length: ${min}–${max} words${o.pruefungsmodus ? `\nConditions: I wrote the tex
 ${a.beilage.autor ? a.beilage.autor + '. ' : ''}${a.beilage.quelle}
 
 ${a.beilage.text.replace(/\*/g, '')}`);
+
+  if (o.video) teile.push(`# The commercial I analyzed\n${o.video}\n(You may not be able to watch it. Assess my text on the basis of what I describe; do not invent details about the video.)`);
+  if (a.aufnahme) teile.push(`# Note\nThis is the script of a spoken pitch of max. ${a.aufnahme.sekunden} seconds (about ${Math.round(a.aufnahme.sekunden * 2.3)} words when spoken). Also assess whether it works when spoken aloud: short sentences, signposting, a strong hook and a clear call to action.`);
 
   teile.push(`# Criteria for this text type (${a.textsorte})
 ${a.kriterien.map((x) => '- ' + x).join('\n')}`);
