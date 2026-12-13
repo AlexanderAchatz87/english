@@ -1,6 +1,6 @@
 # Business English – PMPM
 
-Live: https://alexanderachatz87.github.io/english/
+Live: https://businessenglish.achatz-consulting.at/ (also https://alexanderachatz87.github.io/english/)
 
 E-learning for the Business English course in the Bachelor programme *Produktmarketing und Projektmanagement* (semester 1–2), target level C1.
 
@@ -23,12 +23,18 @@ Every push to `main` is deployed to GitHub Pages by `.github/workflows/pages.yml
 | Path | Content |
 |---|---|
 | `src/content/kurs.ts` | Course structure: topics per semester. A topic without `kapitel` shows as "coming soon". |
-| `src/content/tenses.ts` | Chapter "Tenses": learning sections, practice tasks, drill pool, proofreading texts, chapter test. |
+| `src/content/<chapter>.ts` | One file per chapter (tenses, passive, pitch, swot, marketingmix, survey, marketingtopics, commercials, reading, wordformation): learning sections, practice tasks, drill pool, proofreading texts, writing task, chapter test. |
 | `src/content/schreibaufgaben.ts` | Writing tasks for the writing lab. |
 | `src/lib/prompt.ts` | AI assessment prompt and parser for the `RESULT:` line. |
 | `src/lib/upload.ts` | Reading .docx (fflate), .pdf (pdf.js) and .txt files. |
 | `src/lib/pruefen.ts` | Answer checking (case, punctuation and contractions are ignored). |
 | `src/components/` | Pages and task components. |
+
+## Commercials: suggesting videos
+
+In `src/content/commercials.ts`, add the commercials used in class to `adAufgabe.video.vorschlaege`, e.g.
+`vorschlaege: [{ titel: 'Brand – Title (2024)', url: 'https://www.youtube.com/watch?v=…' }]`.
+They appear as one-click suggestions in the writing lab; students can also paste any YouTube link.
 
 ## Adding a chapter
 

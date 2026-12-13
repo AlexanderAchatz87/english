@@ -6,6 +6,8 @@ import { mixAufgabe } from './marketingmix';
 import { surveyAufgabe } from './survey';
 import { blogAufgabe } from './marketingtopics';
 import { adAufgabe } from './commercials';
+import { summaryAufgabe } from './reading';
+import { produktAufgabe } from './wordformation';
 
 // Writing tasks for the writing lab. Companies, people and figures are fictional.
 
@@ -79,7 +81,7 @@ export const SCHREIBAUFGABEN: Schreibaufgabe[] = [
       'Neutral to semi-formal, polite tone suitable for writing to a manager; concise and reader-friendly.',
     ],
   },
-  processAufgabe, pitchAufgabe, swotAufgabe, mixAufgabe, surveyAufgabe, blogAufgabe, adAufgabe,
+  processAufgabe, pitchAufgabe, swotAufgabe, mixAufgabe, surveyAufgabe, blogAufgabe, adAufgabe, summaryAufgabe, produktAufgabe,
 ];
 
 export const schreibaufgabe = (id: string) => SCHREIBAUFGABEN.find((a) => a.id === id);
