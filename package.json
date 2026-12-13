@@ -8,7 +8,9 @@
     "dev": "vite",
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "esbuild scripts/qa/check.ts --bundle --platform=node --outfile=qa-output/check.cjs --log-level=error && node qa-output/check.cjs",
+    "e2e": "node scripts/qa/e2e.cjs"
   },
   "dependencies": {
     "fflate": "^0.8.4",
