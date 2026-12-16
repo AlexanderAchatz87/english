@@ -135,13 +135,13 @@ const uebungen: Aufgabe[] = [
     erklaerung: 'Continuous passive: being + past participle. Modal passive: modal + be + past participle.', regel: 'formen',
   },
   // Worksheet task 3: active → passive
-  text('rw1', 'Rewrite the sentence in the passive. Leave out the agent.', '*Someone has hacked our Instagram account.*', ['Our Instagram account has been hacked'], 'present perfect → has been + past participle; "someone" is left out.', 'umformen', 'Our Instagram account …'),
+  text('rw1', 'Rewrite the sentence in the passive. Leave out the agent.', '*Someone has hacked our Instagram account.*', ['Our Instagram account has been hacked', 'Our Instagram account\'s been hacked'], 'present perfect → has been + past participle; "someone" is left out.', 'umformen', 'Our Instagram account …'),
   text('rw2', 'Rewrite the sentence in the passive. Leave out the agent.', '*They are renovating the showroom this month.*', ['The showroom is being renovated this month'], 'present continuous → is being + past participle.', 'umformen', 'The showroom …'),
   text('rw3', 'Rewrite the sentence in the passive. Leave out the agent.', '*We will deliver your order within 48 hours.*', ['Your order will be delivered within 48 hours'], 'will → will be + past participle.', 'umformen', 'Your order …'),
   text('rw4', 'Rewrite the sentence in the passive. Keep the agent.', '*An external agency wrote the press release.*', ['The press release was written by an external agency'], 'past simple → was + past participle; by + agent.', 'umformen', 'The press release …'),
-  text('rw5', 'Rewrite the sentence in the passive. Leave out the agent.', '*You must sign the contract before the start date.*', ['The contract must be signed before the start date'], 'modal + be + past participle.', 'umformen', 'The contract …'),
+  text('rw5', 'Rewrite the sentence in the passive. Leave out the agent.', '*You must sign the contract before the start date.*', ['The contract must be signed before the start date', 'The contract has to be signed before the start date'], 'modal + be + past participle.', 'umformen', 'The contract …'),
   text('rw6', 'Rewrite the sentence in the passive. Leave out the agent.', '*They had already shipped the goods when the customer canceled the order.*', ['The goods had already been shipped when the customer canceled the order', 'The goods had already been shipped when the customer cancelled the order'], 'past perfect → had been + past participle. The second clause stays active.', 'umformen', 'The goods …'),
-  gaps('g1', 'Put the verbs into the correct passive form.', 'Our new energy drink [[is produced]] (produce) in Austria. Since last year, more than two million cans [[have been sold]] (sell). At the moment, a new sugar-free version [[is being tested]] (test). It [[will be launched|is going to be launched]] (launch) next spring.', 'present simple → is produced · since → have been sold · at the moment → is being tested · future → will be launched.', 'formen'),
+  gaps('g1', 'Put the verbs into the correct passive form.', 'Our new energy drink [[is produced]] (produce) in Austria. Since last year, more than two million cans [[have been sold]] (sell). At the moment, a new sugar-free version [[is being tested]] (test). It [[will be launched|is going to be launched|is being launched]] (launch) next spring.', 'present simple → is produced · since → have been sold · at the moment → is being tested · future → will be launched.', 'formen'),
   gaps('g2', 'Put the verbs into the correct passive form.', 'The campaign [[was created]] (create) by a small agency in 2024. Before it [[was published]] (publish), it [[had been tested|was tested]] (test) with 300 customers. The results [[were presented]] (present) to the board in May.', 'Past events → past simple passive; before another past event → past perfect passive.', 'formen'),
   // Reporting passive
   wahl('rp1', 'Sales [are expected to rise|are expected rising|expect to rise] by 5% next year.', 'subject + passive + to-infinitive.', 'reporting'),
@@ -195,13 +195,13 @@ const pool: Aufgabe[] = [
   wahl('t18', 'The parcels [were being loaded|were loading|were be loaded] when the truck arrived.', 'past continuous passive: were being + past participle.', 'formen'),
   wahl('t19', 'By the end of the year, 10,000 units [will have been sold|will have sold|will been sold].', 'future perfect passive.', 'formen'),
   wahl('t20', 'The samples [should be stored|should store|should stored] at 4 °C.', 'modal passive.', 'formen'),
-  wahl('t21', 'The contract [was signed|signed|has signed] on 3 March.', 'past simple passive with a date.', 'formen'),
+  wahl('t21', 'The contract [was signed|signed|has signed] on March 3.', 'past simple passive with a date.', 'formen'),
   wahl('t22', 'Our employees [are trained|are train|train] every six months.', 'present simple passive.', 'formen'),
   wahl('t23', 'The goods [were delivered|delivered|were deliver] to the wrong address.', 'The goods don\'t deliver themselves → passive.', 'warum'),
   wahl('t24', 'The survey results [have not been analyzed|have not analyzed|are not analyze] yet.', 'yet → present perfect passive.', 'formen'),
   wahl('t25', '[Was the order confirmed|Did the order confirmed|Was the order confirm] by e-mail?', 'question: Was + subject + past participle.', 'formen'),
   wahl('t26', 'The logo [was designed by|was designed from|designed by] a student.', 'agent with by.', 'umformen'),
-  wahl('t27', 'The client [was sent|was send|sent] a new offer.', 'two objects: the client was sent the offer.', 'umformen'),
+  wahl('t27', 'Yesterday, the client [was sent|was send|were sent] a new offer by our sales team.', 'two objects: the client was sent the offer.', 'umformen'),
   wahl('t28', 'Each application [is checked|checks|is checking] by two members of staff.', 'present simple passive in a process.', 'prozess'),
   wahl('t29', 'Once the order [has been approved|has approved|is approving], it is forwarded to the warehouse.', 'time clause: present perfect passive.', 'prozess'),
   wahl('t30', 'The bottles are filled, sealed and [labeled|are label|labeling].', 'be is not repeated: are filled, sealed and labeled.', 'prozess'),
@@ -211,7 +211,7 @@ const pool: Aufgabe[] = [
   wahl('t34', 'The data [is stored|stores|is storing] on servers in the EU.', 'present simple passive.', 'formen'),
   wahl('t35', 'The new manager [is known|knows|is knowing] to be very demanding.', 'reporting passive: be known to.', 'reporting'),
   wahl('t36', 'The guests [will be met|will meet|will be meet] at the airport by our driver.', 'will be + past participle.', 'formen'),
-  wahl('t37', 'A new branch [was opened|opened|was open] in Linz in 2023.', 'past simple passive.', 'formen'),
+  wahl('t37', 'A new branch [was opened|has been opened|is opened] in Linz in 2023.', 'in 2023 = finished time → past simple passive.', 'formen'),
   wahl('t38', 'The machine [can be controlled|can controlled|can be control] via an app.', 'modal passive.', 'formen'),
   wahl('t39', 'The problem [happened|was happened|has been happened] during the update.', 'happen has no object → no passive.', 'umformen'),
   wahl('t40', 'Our profits [are estimated to be|are estimating to be|estimate to be] 15% higher than last year.', 'reporting passive.', 'reporting'),
@@ -221,7 +221,7 @@ const pool: Aufgabe[] = [
 
 const korrektur: AufgabeFehler[] = [
   fehler('k1', 'Customer e-mail: find the 6 mistakes.', 'Dear Mr. Lang, thank you for your order. We are pleased to inform you that your goods {was|were|plural subject (goods) → were} shipped yesterday. The parcel {is been|is being|continuous passive: is being + past participle} delivered by DPD and should {arrived|arrive|after should → base form (or: should be delivered)} on Thursday. Unfortunately, one item {has not be|has not been|present perfect passive: has been} included because it {is sell|is sold|passive: be + past participle (sold)} out. It will be {send|sent|past participle of send: sent} to you as soon as possible. Kind regards, Customer Service', 'Passive forms: be (in the right tense) + past participle.', 'formen'),
-  fehler('k2', 'Process description: find the 6 mistakes.', 'How our coffee is produced: First, the beans {are harvest|are harvested|past participle: harvested} by hand. Then they {dried|are dried|the beans don\'t dry themselves here → passive} in the sun for two weeks. After that, the beans {is roasted|are roasted|plural → are} in our roastery in Vienna. Once they {have cooled|have been cooled|the beans are cooled by someone → passive}, they are {pack|packed|past participle: packed} in recyclable bags. Finally, the bags {are deliver|are delivered|past participle: delivered} to cafés all over Austria.', 'Process descriptions: present simple passive (is/are + past participle).', 'prozess'),
+  fehler('k2', 'Process description: find the 6 mistakes.', 'How our coffee is produced: First, the beans {are harvest|are harvested|past participle: harvested} by hand. Then they {dried|are dried|the beans don\'t dry themselves here → passive} in the sun for two weeks. After that, the beans {is roasted|are roasted|plural → are} in our roastery in Vienna. Once they {have checked|have been checked|the beans are checked by someone → passive}, they are {pack|packed|past participle: packed} in recyclable bags. Finally, the bags {are deliver|are delivered|past participle: delivered} to cafés all over Austria.', 'Process descriptions: present simple passive (is/are + past participle).', 'prozess'),
   fehler('k3', 'Meeting minutes: find the 5 mistakes.', 'Minutes of the marketing meeting, 12 May. The meeting {opened|was opened|someone opened it → passive} by the head of marketing at 9 a.m. It {decided|was decided|It was decided that … = reporting passive} that the launch will be postponed. The new budget {has approve|has been approved|present perfect passive} by the CFO. The final designs {will presented|will be presented|will be + past participle} next week. It {is expect|is expected|reporting passive: is expected} that the campaign will start in July.', 'Minutes use the passive to sound objective.', 'stil'),
 ];
 

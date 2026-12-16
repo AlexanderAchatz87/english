@@ -175,12 +175,12 @@ const uebungen: Aufgabe[] = [
   wahl('m17', 'We need more [advertising|advertisings|an advertising] to reach young people.', 'advertising is uncountable.', 'promotion'),
   wahl('m18', 'Did you see the new Red Bull [commercial|advertising|reclame] on YouTube?', 'commercial = an ad on TV/video. ("Reklame" is a false friend.)', 'promotion'),
   gaps('m19', 'Complete the product description of a new energy drink.', 'Our new energy drink is aimed at gamers. The product [[range|line]] includes three flavors. The can has a matte black [[design]] and is fully recyclable. It is sold at a [[premium]] price of €2.49 and is available in supermarkets, gas stations and our online [[shop|store]]. We [[promote|advertise|market]] it through e-sports sponsorships and Twitch streamers.', 'product range/line · design · premium price · online shop · promote/advertise.', 'vierp'),
-  gaps('m20', 'Complete with distribution vocabulary.', 'We don\'t sell directly to customers. Our products go from the factory to a [[wholesaler]], who supplies supermarkets and other [[retailers]]. Recently, we also opened our own [[online|e-commerce]] shop, so customers can order directly. This combination of online and offline channels is called [[omnichannel|multichannel]] distribution.', 'wholesaler → retailer → customer; omnichannel = all channels connected.', 'place'),
+  gaps('m20', 'Complete with distribution vocabulary.', 'We don\'t sell directly to customers. Our products go from the factory to a [[wholesaler]], who supplies supermarkets and other [[retailers|shops|stores]]. Recently, we also opened our own [[online|e-commerce]] shop, so customers can order directly. This combination of online and offline channels is called [[omnichannel|multichannel]] distribution.', 'wholesaler → retailer → customer; omnichannel = all channels connected.', 'place'),
 ];
 
 const pool: Aufgabe[] = [
   wahl('t01', 'Packaging is part of the [product|place|price].', 'packaging → product.', 'vierp'),
-  wahl('t02', 'Discounts are part of the [price|promotion|product].', 'discounts, payment terms → price. (Short-term sales promotions like coupons → promotion.)', 'vierp'),
+  wahl('t02', 'Permanent volume discounts for retailers are part of the [price|promotion|product].', 'discounts, payment terms → price. (Short-term sales promotions like coupons → promotion.)', 'vierp'),
   wahl('t03', 'Logistics is part of [place|product|price].', 'logistics, channels → place.', 'vierp'),
   wahl('t04', 'Sponsorship is part of [promotion|place|price].', 'communication → promotion.', 'vierp'),
   wahl('t05', 'The brand name is part of the [product|promotion|place].', 'brand → product.', 'vierp'),
@@ -191,7 +191,7 @@ const pool: Aufgabe[] = [
   wahl('t10', 'Starting with a high price and lowering it later is called [price skimming|penetration pricing|economy pricing].', 'skimming = "taking the cream off the top".', 'price'),
   wahl('t11', '€4.99 instead of €5 is an example of [psychological pricing|bundle pricing|premium pricing].', 'prices that seem lower.', 'price'),
   wahl('t12', 'Snacks and soft drinks usually use [intensive|exclusive|selective] distribution.', 'as many outlets as possible.', 'place'),
-  wahl('t13', 'Luxury watches usually use [exclusive|intensive|selective] distribution.', 'very few outlets.', 'place'),
+  wahl('t13', 'Luxury sports cars usually use [exclusive|intensive|selective] distribution.', 'very few outlets.', 'place'),
   wahl('t14', 'A company that buys large quantities and sells to shops is a [wholesaler|retailer|consumer].', 'wholesaler → retailer.', 'place'),
   wahl('t15', 'A shop that sells to the final customer is a [retailer|wholesaler|supplier].', 'retail = selling to consumers.', 'place'),
   wahl('t16', '"Buy one, get one free" is an example of [sales promotion|public relations|sponsorship].', 'short-term incentive → sales promotion.', 'promotion'),
@@ -204,7 +204,7 @@ const pool: Aufgabe[] = [
   wahl('t23', 'Online check-in belongs to [process|people|product].', 'how the service is delivered.', 'siebenp'),
   wahl('t24', 'What is the [price|prize|cost] of this jacket?', 'price = what the customer pays.', 'price'),
   wahl('t25', 'The [costs|prices|prizes] of raw materials have increased.', 'costs = what a company spends.', 'price'),
-  wahl('t26', 'We [charge|cost|ask] a small fee for express delivery.', 'charge a fee.', 'price'),
+  wahl('t26', 'We [charge|cost|pay] a small fee for express delivery.', 'charge a fee.', 'price'),
   wahl('t27', 'The company spends millions on [advertising|advertisings|advertisement] every year.', 'uncountable: advertising.', 'promotion'),
   wahl('t28', 'This product is [aimed at|aimed to|aimed for] young professionals.', 'be aimed at = target.', 'product'),
   wahl('t29', 'Our products are [available|availably|avaiable] in over 2,000 stores.', 'available.', 'place'),

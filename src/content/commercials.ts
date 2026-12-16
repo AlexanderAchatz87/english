@@ -191,7 +191,7 @@ const pool: Aufgabe[] = [
   wahl('t32', 'At the end, the logo [appears|appear|is appear] on the screen.', 'he/she/it + -s.', 'analyse'),
   wahl('t33', 'We [hear|listen|are hearing to] a calm voice-over.', 'hear = perceive.', 'analyse'),
   wahl('t34', 'The ad uses fast [cuts|cutting|cuttings] to create energy.', 'fast cuts.', 'film'),
-  wahl('t35', 'Overall, I think the ad is highly [effective|efficient|effectual] because people remember the brand.', 'effective = achieves its goal.', 'bewerten'),
+  wahl('t35', 'Overall, I think the ad is highly [effective|efficient|affective] because people remember the brand.', 'effective = achieves its goal.', 'bewerten'),
   wahl('t36', 'In my [opinion|meaning|view of] the ad is too long.', 'In my opinion (German Meinung ≠ meaning).', 'bewerten'),
 ];
 

@@ -30,6 +30,17 @@ Every push to `main` is deployed to GitHub Pages by `.github/workflows/pages.yml
 | `src/lib/pruefen.ts` | Answer checking (case, punctuation and contractions are ignored). |
 | `src/components/` | Pages and task components. |
 
+## SCORM package for Moodle
+
+Every deploy also publishes `business-english-scorm.zip` next to the site (`…/business-english-scorm.zip`).
+Build it locally with `npm run build && python3 scorm/build.py` → `downloads/business-english-scorm.zip`.
+
+- The package runs the course in a frame (`scorm/start.html`) and talks to Moodle via SCORM 1.2 (`scorm/scorm.js`).
+- Progress is saved in Moodle (`cmi.suspend_data`) and restored on any device; the last page is remembered.
+- Score = average of the best chapter test results (0–100, chapters without a test count as 0).
+- Status: *incomplete* until every chapter test is passed (80 %), then *passed*.
+- Without an LMS, the package works like the website.
+
 ## Commercials: suggesting videos
 
 In `src/content/commercials.ts`, add the commercials used in class to `adAufgabe.video.vorschlaege`, e.g.

@@ -5,7 +5,7 @@ import { fehler, gaps, mc, standardTest, text, wahl } from './helfer';
 
 const ARTIKEL_A = `**Alpine start-up bets on refillable shampoo**
 
-*Innsbruck.* When Lisa Moser founded Klarwerk in 2023, her idea seemed modest: shampoo sold in aluminium bottles that customers refill at partner shops. Two years later, the company is available in 340 drugstores across Austria and southern Germany and expects revenue of €4.2 million this year – almost three times the figure for 2024.
+*Innsbruck.* When Lisa Moser founded Klarwerk in 2023, her idea seemed modest: shampoo sold in aluminium bottles that customers refill at partner shops. Today, the company is available in 340 drugstores across Austria and southern Germany. Its revenue rose to €4.2 million in 2025 – almost three times the figure for 2024.
 
 The growth has not been painless. Last spring, a supplier in Italy went bankrupt, and Klarwerk could not deliver for six weeks. "We lost some of our most loyal customers," Moser admits. Since then, the company has worked with two suppliers instead of one.
 
@@ -145,7 +145,7 @@ const uebungen: Aufgabe[] = [
     erklaerung: 'Inverted pyramid: most important information first.', regel: 'aufbau',
   },
   mc('r19', 'Which sentence is the best start for a summary of article A?', ['The article "Alpine start-up bets on refillable shampoo" reports on the growth and challenges of the Austrian company Klarwerk.', 'I think Klarwerk is a great company.', 'When Lisa Moser founded Klarwerk in 2023, her idea seemed modest.', 'Shampoo is important for everyone.'], 'Source + topic, neutral, own words.', 'zusammenfassen'),
-  gaps('r20', 'Complete the summary of article B.', 'The article [[reports|focuses|reports on]] on a six-month trial of a four-day week at Hollerbau. [[According]] to the company, productivity rose and sick days fell. [[However|But]], customer service was difficult on Fridays. The managing director [[explains|points out]] that one model does not fit all employees.', 'reports on · according to · however · reporting verb in the present simple.', 'zusammenfassen', ARTIKEL_B),
+  gaps('r20', 'Complete the summary of article B.', 'The article [[reports|focuses]] on a six-month trial of a four-day week at Hollerbau. [[According]] to the company, productivity rose and sick days fell. [[However|But]], customer service was difficult on Fridays. The managing director [[explains|points out|says]] that one model does not fit all employees.', 'reports on · according to · however · reporting verb in the present simple.', 'zusammenfassen', ARTIKEL_B),
 ];
 
 const pool: Aufgabe[] = [
@@ -188,9 +188,9 @@ const pool: Aufgabe[] = [
 ];
 
 const korrektur: AufgabeFehler[] = [
-  fehler('k1', 'Summary: find the 5 mistakes.', 'The article "Alpine start-up bets on refillable shampoo" {report|reports|he/she/it → -s} on the Austrian company Klarwerk. {According the article|According to the article|according to}, revenue has almost tripled. {Despite|However|however + new sentence}, the company had problems with a supplier. Experts doubt {if|whether|doubt whether (formal)} customers will pay much more. The article focuses {about|on|focus on} price as the biggest obstacle.', 'Present simple, according to, linking words, prepositions.', 'zusammenfassen'),
+  fehler('k1', 'Summary: find the 5 mistakes.', 'The article "Alpine start-up bets on refillable shampoo" {report|reports|he/she/it → -s} on the Austrian company Klarwerk. {According the article|According to the article|according to}, revenue has almost tripled. {Despite|However|however + new sentence}, the company had problems with a supplier. Experts are {sceptic|skeptical|adjective: skeptical (AE) – sceptic is not an adjective} that customers will pay much more. The article focuses {about|on|focus on} price as the biggest obstacle.', 'Present simple, according to, linking words, prepositions.', 'zusammenfassen'),
   fehler('k2', 'Summary: find the 5 mistakes.', 'The text {deals about|deals with|deal with} a four-day week trial at Hollerbau. Productivity rose by 9 percent and sick days {fell down|fell|fall, not fall down}. {In addition|However|contrast follows}, customer service was difficult on Fridays. The managing director {explained|explains|summaries in the present simple} that one size does not fit all. The chamber of commerce warns that small companies {can|cannot|the text says they could not copy it} simply copy the model.', 'Prepositions, contrast, tense and accuracy of content.', 'zusammenfassen'),
-  fehler('k3', 'Reading notes: find the 4 mistakes.', 'Skimming means reading {slowly|quickly|skimming is fast} to get the main idea. Scanning means looking for {the main idea|specific information|scanning = specific facts}. Klarwerk\'s {benefit|revenue|Umsatz = revenue} is €4.2 million. Last spring, its Italian supplier went {broken|bankrupt|go bankrupt}.', 'Strategies and business vocabulary.', 'strategien'),
+  fehler('k3', 'Reading notes: find the 4 mistakes.', 'Skimming means reading {slowly|quickly|skimming is fast} to get the main idea. Scanning means looking for {the main idea|specific information|scanning = specific facts}. Klarwerk\'s {benefit|revenue|Umsatz = revenue} was €4.2 million in 2025. Last spring, its Italian supplier went {broken|bankrupt|go bankrupt}.', 'Strategies and business vocabulary.', 'strategien'),
 ];
 
 const training = { titel: 'Reading drill', info: 'strategies, signal words, attitude', text: 'Practice reading strategies, signal words, reporting verbs and the language of summaries.', pool };

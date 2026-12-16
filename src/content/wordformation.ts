@@ -100,7 +100,7 @@ const uebungen: Aufgabe[] = [
   },
   gaps('w2', 'Complete with the correct form of the word in brackets.', 'Our main (COMPETE) [[competitor]] has lowered its prices. To stay (COMPETE) [[competitive]], we must improve our (PRODUCE) [[productivity]]. Last year, the (GROW) [[growth]] of the company was impressive, and the new product was very (SUCCEED) [[successful]].', 'Person → competitor; be + adjective → competitive; noun → productivity, growth; adjective → successful.', 'wortarten'),
   gaps('w3', 'Complete with the correct form of the word in brackets.', 'The (MANAGE) [[management]] team made a quick (DECIDE) [[decision]]. Sales rose (SIGNIFICANT) [[significantly]] after the (LAUNCH) [[launch]]. The project was (PROFIT) [[profitable]] from the start.', 'Noun after "the"; adverb after a verb; adjective after "was".', 'wortarten'),
-  gaps('w4', 'Add the correct negative prefix.', 'The plan is [[im]]possible. The supplier is [[un]]reliable. The customers were [[dis]]satisfied. Using the logo without permission is [[il]]legal. His behavior was [[ir]]responsible.', 'im- before p; il- before l; ir- before r.', 'praefixe'),
+  gaps('w4', 'Add the correct negative prefix.', 'The plan is [[im]]possible. The supplier is [[un]]reliable. The customers were [[dis|un]]satisfied. Using the logo without permission is [[il]]legal. His behavior was [[ir]]responsible.', 'im- before p; il- before l; ir- before r.', 'praefixe'),
   {
     id: 'w5', typ: 'zuordnen', frage: 'Match the prefix with its meaning.',
     paare: [['mis-', 'wrongly'], ['over-', 'too much'], ['re-', 'again'], ['co-', 'together'], ['pre-', 'before']],
@@ -109,7 +109,7 @@ const uebungen: Aufgabe[] = [
   wahl('w6', 'The [employee|employer|employment] received a bonus from her boss.', '-ee = person who receives (the employer gives).', 'suffixe-n'),
   wahl('w7', 'The [employer|employee|employable] pays the salaries.', '-er = person who does.', 'suffixe-n'),
   wahl('w8', 'Austria\'s [economic|economical|economy] growth slowed down.', 'economic = related to the economy.', 'suffixe-a'),
-  wahl('w9', 'This car is very [economical|economic|economics] – it uses only 4 litres.', 'economical = saving money.', 'suffixe-a'),
+  wahl('w9', 'This car is very [economical|economic|economics] – it uses only 4 liters.', 'economical = saving money.', 'suffixe-a'),
   wahl('w10', 'The launch was very [successful|success|successfully].', 'be + adjective.', 'suffixe-a'),
   wahl('w11', 'She presented the results [clearly|clear|clearness].', 'adverb describes the verb.', 'suffixe-a'),
   text('w12', 'Write the noun.', '*analyze → the …*', ['analysis'], 'analyze → analysis (person: analyst).', 'wortarten', 'noun'),
@@ -146,7 +146,7 @@ const pool: Aufgabe[] = [
   wahl('t10', 'They [successfully|successful|success] launched the app.', 'adverb before verb.', 'suffixe-a'),
   wahl('t11', 'Prices rose [slightly|slight|slightness].', 'adverb.', 'suffixe-a'),
   wahl('t12', 'The new model is [unreliable|disreliable|inreliable].', 'un-reliable.', 'praefixe'),
-  wahl('t13', 'Customers were [dissatisfied|unsatisfied|missatisfied] with the service.', 'dissatisfied (common business collocation).', 'praefixe'),
+  wahl('t13', 'Customers were [dissatisfied|insatisfied|missatisfied] with the service.', 'dis- + satisfied (unsatisfied also exists, but dissatisfied is the usual business word).', 'praefixe'),
   wahl('t14', 'That plan is [impossible|unpossible|inpossible].', 'im- before p.', 'praefixe'),
   wahl('t15', 'Copying the design is [illegal|unlegal|inlegal].', 'il- before l.', 'praefixe'),
   wahl('t16', 'The results were [irregular|unregular|inregular].', 'ir- before r.', 'praefixe'),
@@ -175,8 +175,8 @@ const pool: Aufgabe[] = [
 ];
 
 const korrektur: AufgabeFehler[] = [
-  fehler('k1', 'Product description: find the 6 mistakes.', 'The new SolarBox is an {innovation|innovative|adjective before noun} power bank for outdoor fans. It is extremely {rely|reliable|adjective after be} and charges {quick|quickly|adverb describes the verb}. Thanks to its {flexible|flexibility|noun after its} design, it fits in every backpack. The SolarBox is {environmental|environmentally|adverb + adjective} friendly and {afford|affordable|adjective after be} for students.', 'Word class: noun, adjective or adverb?', 'wortarten'),
-  fehler('k2', 'Report: find the 5 mistakes.', 'Last year was very {success|successful|be + adjective} for our company. Sales grew {significant|significantly|adverb after verb}, and our {competitive|competitors|noun: the companies we compete with} lost market share. However, the {grow|growth|noun after the} of costs is a problem, and some customers are {unsatisfied|dissatisfied|dissatisfied is the usual collocation}.', 'Word families and prefixes.', 'wortarten'),
+  fehler('k1', 'Product description: find the 6 mistakes.', 'The new SolarBox is an {innovation|innovative|adjective before noun} power bank for outdoor fans. It is extremely {rely|reliable|adjective after be} and charges {quick|quickly|adverb describes the verb}. Thanks to its {compactness|compact|adjective before a noun} design, it fits in every backpack. The SolarBox is {environmental|environmentally|adverb + adjective} friendly and {afford|affordable|adjective after be} for students.', 'Word class: noun, adjective or adverb?', 'wortarten'),
+  fehler('k2', 'Report: find the 5 mistakes.', 'Last year was very {success|successful|be + adjective} for our company. Sales grew {significant|significantly|adverb after verb}, and our {competitive|competitors|noun: the companies we compete with} lost market share. However, the {grow|growth|noun after the} of costs is a problem, and some customers are {insatisfied|dissatisfied|dis- + satisfied}.', 'Word families and prefixes.', 'wortarten'),
   fehler('k3', 'E-mail (American English): find the 4 mistakes.', 'We need to {prioritise|prioritize|AE uses -ize – do not mix} the new project. The current process is {unefficient|inefficient|in- + efficient}, so we will {simplicate|simplify|-ify} it. The {economical|economic|economic = related to the economy} situation makes this even more important.', 'Spelling variety, prefixes, verb formation, economic vs economical.', 'verben'),
 ];
 

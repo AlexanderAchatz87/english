@@ -240,7 +240,7 @@ const uebungen: Aufgabe[] = [
   },
   {
     id: 'gap2', typ: 'gaps', frage: 'Put the verbs in brackets into the correct tense.',
-    text: 'When I [[joined]] (join) the team two years ago, we [[had]] (have) only 500 customers. Now we [[serve]] (serve) more than 4,000. I [[have been working|\'ve been working|have worked|\'ve worked]] (work) as a project assistant since last fall, and I [[am currently preparing|\'m currently preparing]] (currently / prepare) my first product launch.',
+    text: 'When I [[joined]] (join) the team two years ago, we [[had]] (have) only 500 customers. Now we [[serve|are serving|\'re serving]] (serve) more than 4,000. I [[have been working|\'ve been working|have worked|\'ve worked]] (work) as a project assistant since last fall, and I [[am currently preparing|\'m currently preparing]] (currently / prepare) my first product launch.',
     erklaerung: 'joined, had – two years ago → past simple · serve – a fact now → present simple · have been working – since last fall → present perfect (continuous) · am currently preparing – in progress now.', regel: regel('kontraste'),
   },
 
@@ -261,8 +261,8 @@ const uebungen: Aufgabe[] = [
   // Worksheet 1 – Task 5: Have you ever …?
   {
     id: 'ever1', typ: 'gaps', frage: 'Complete the networking conversation.',
-    text: 'A: [[Have you ever worked]] (you / ever / work) for an international company?\nB: Yes, I [[have]]. I [[did]] an internship at a PR agency in Dublin in 2023.\nA: Really? What [[did you do]] (you / do) there?\nB: I mainly [[wrote]] (write) press releases. I [[have never learned|\'ve never learned|have never learnt|\'ve never learnt]] (never / learn) so much in such a short time!',
-    erklaerung: 'Experience question → present perfect; as soon as you give details with a finished time (in 2023, there), switch to the past simple.', regel: regel('present-perfect'),
+    text: 'A: [[Have you ever worked]] (you / ever / work) for an international company?\nB: Yes, I [[have]]. I [[did]] (do) an internship at a PR agency in Dublin in 2023.\nA: Really? What [[did you do]] (you / do) there?\nB: I mainly [[wrote]] (write) press releases. I [[have never learned|\'ve never learned|have never learnt|\'ve never learnt|never learned|never learnt]] (never / learn) so much in such a short time!',
+    erklaerung: 'Experience question → present perfect; as soon as you give details with a finished time (in 2023, there), switch to the past simple. In the last sentence, both *I\'ve never learned* (life experience up to now) and *I never learned* (during the internship) are correct.', regel: regel('present-perfect'),
   },
   {
     id: 'ever2', typ: 'mc', frage: 'Which answer to "Have you ever given a presentation in English?" is correct?',
@@ -288,7 +288,7 @@ const uebungen: Aufgabe[] = [
   },
   {
     id: 'mc4', typ: 'mc', frage: 'Choose the best option.', angabe: '*Our sales figures are terrible. We ___ our annual target.*',
-    optionen: ['are going to miss', 'miss', 'are missing', 'have missed'],
+    optionen: ['are going to miss', 'miss', 'were missing', 'had missed'],
     loesung: 0, erklaerung: 'A prediction based on present evidence → going to.', regel: regel('future'),
   },
   {
@@ -331,7 +331,7 @@ const uebungen: Aufgabe[] = [
   {
     id: 'story1', typ: 'gaps', frage: 'Project story: put the verbs into the correct past tense.',
     angabe: 'The Sydney Opera House is a famous example of a project that went far over time and budget.',
-    text: 'In 1957, the Danish architect Jørn Utzon [[won]] (win) an international design competition. Construction [[began]] (begin) in 1959. While the builders [[were working|was working]] (work) on the foundations, the engineers still [[did not know|didn\'t know]] (not know) how to build the famous roof shells. By 1966, the costs [[had risen|had increased]] (rise) dramatically, and Utzon [[left]] (leave) the project. The building finally [[opened]] (open) in 1973 – ten years later than planned.',
+    text: 'In 1957, the Danish architect Jørn Utzon [[won]] (win) an international design competition. Construction [[began]] (begin) in 1959. While the builders [[were working]] (work) on the foundations, the engineers still [[did not know|didn\'t know]] (not know) how to build the famous roof shells. By 1966, the costs [[had risen]] (rise) dramatically, and Utzon [[left]] (leave) the project. The building finally [[opened]] (open) in 1973 – ten years later than planned.',
     erklaerung: 'Main events → past simple · background in progress → past continuous · "before another past point" (by 1966) → past perfect.', regel: regel('past-perfect'),
   },
   {
@@ -423,10 +423,10 @@ const training: Aufgabe[] = [
   l('t06', 'She [has been working|is working|works] here for six years.', 'for + period up to now → present perfect continuous.', 'present-perfect-continuous'),
   l('t07', 'This product [belongs|is belonging] to our premium range.', 'belong is a state verb → no continuous.', 'present-continuous'),
   l('t08', 'We [need|are needing] more data before we decide.', 'need is a state verb → no continuous.', 'present-continuous'),
-  l('t09', 'When the client called, I [was preparing|prepared|have prepared] the presentation.', 'background action interrupted → past continuous.', 'past-continuous'),
+  l('t09', 'When the client called, I [was still preparing|still prepared|have still prepared] the presentation, so I asked her to call back later.', 'background action interrupted → past continuous.', 'past-continuous'),
   l('t10', 'By the time the agency delivered the designs, we [had already printed|already printed|have already printed] the brochures.', 'earlier past action → past perfect.', 'past-perfect'),
   l('t11', 'Spotify [started|has started] in Sweden in 2006.', 'in 2006 → past simple.', 'past-simple'),
-  l('t12', 'Look at these figures! We [are going to miss|will miss] our target.', 'prediction based on evidence → going to.', 'future'),
+  l('t12', 'Look at these figures – with only two weeks left, we [are going to miss|miss|have been missing] our target.', 'prediction based on evidence → going to.', 'future'),
   l('t13', 'It\'s decided: next year we [are going to open|will have opened|open] an office in Munich.', 'a plan decided before → going to.', 'future'),
   l('t14', '"The phone is ringing." – "Don\'t worry, [I\'ll get|I\'m getting|I get] it."', 'spontaneous decision → will.', 'future'),
   l('t15', 'We [are meeting|meet] the client at 10 a.m. tomorrow – it\'s in my calendar.', 'fixed arrangement → present continuous.', 'future'),
@@ -439,7 +439,7 @@ const training: Aufgabe[] = [
   l('t23', '[How long have you worked|How long do you work|How long are you working] for this company?', 'duration up to now → present perfect.', 'mistakes'),
   l('t24', 'I [haven\'t finished|don\'t finish|am not finishing] the report yet.', 'yet → present perfect.', 'present-perfect'),
   l('t25', '[Did you send|Have you sent] the invoice yesterday?', 'yesterday → past simple.', 'past-simple'),
-  l('t26', 'LEGO [has made|made|is making] toys since 1949.', 'since → present perfect.', 'since-for'),
+  l('t26', 'LEGO [has made|made|is making] plastic bricks since 1949.', 'since → present perfect.', 'since-for'),
   l('t28', 'Last quarter, our revenue [rose|has risen|rises] by 8%.', 'last quarter → past simple.', 'past-simple'),
   l('t29', 'I [have never worked|am never working|never work] with an influencer before.', 'experience up to now → present perfect.', 'present-perfect'),
   l('t30', 'The designers [were still working|still worked|still work] on the logo when the client changed the brief.', 'in progress when interrupted → past continuous.', 'past-continuous'),
@@ -452,28 +452,28 @@ const training: Aufgabe[] = [
   l('t37', 'Apple [releases|is releasing] a new iPhone every September.', 'every September → routine → present simple.', 'present-simple'),
   l('t39', 'If the test results are positive, we [will launch|launch|are launching] the product in June.', 'main clause of a first conditional → will.', 'future'),
   l('t40', 'As soon as I [receive|will receive|received] the figures, I\'ll send you the report.', 'time clause → present simple.', 'future'),
-  l('t41', 'Before the 2020 campaign, we [had never seen|have never seen|never saw] such high demand.', 'before a past point → past perfect.', 'past-perfect'),
+  l('t41', 'Before the 2020 campaign, we [had never seen|have never seen|never see] such high demand.', 'before a past point → past perfect.', 'past-perfect'),
   l('t42', 'Once the client [had approved|has approved|approves] the budget, we started production.', 'first approved, then started → past perfect.', 'past-perfect'),
   l('t43', 'Nike [has sponsored|sponsors|sponsored] athletes for decades.', 'for decades up to now → present perfect.', 'since-for'),
   l('t44', 'Starbucks [opened|has opened|opens] its first store in Seattle in 1971.', 'in 1971 → past simple.', 'past-simple'),
   l('t45', 'Up to now, we [have received|received|receive] 240 survey responses.', 'up to now → present perfect.', 'present-perfect'),
-  l('t46', 'Sorry I\'m late. [Have you been waiting|Did you wait|Are you waiting] long?', 'duration up to now → present perfect continuous.', 'present-perfect-continuous'),
-  l('t47', 'I [\'m staying|stay] at a hotel near the office this week while my apartment is renovated.', 'temporary situation → present continuous.', 'present-continuous'),
+  l('t46', 'Sorry I\'m late. [Have you been waiting|Do you wait|Are you waiting] long?', 'duration up to now → present perfect continuous.', 'present-perfect-continuous'),
+  l('t47', 'I [am staying|stay] at a hotel near the office this week while my apartment is being renovated.', 'temporary situation → present continuous.', 'present-continuous'),
   l('t48', 'She [works|is working] in the finance department – she\'s been there for years.', 'permanent situation → present simple.', 'present-simple'),
   l('t50', 'Two years ago, we [didn\'t have|haven\'t had|don\'t have] an online shop.', 'ago → past simple.', 'past-simple'),
   l('t51', 'When did you [start|started|have started] your internship?', 'did + base form.', 'past-simple'),
-  l('t52', 'I think we [will need|are needing|need] more staff next year.', 'prediction based on opinion (I think) → will.', 'future'),
+  l('t52', 'I think we [will need|are needing|needed] more staff next year.', 'prediction based on opinion (I think) → will.', 'future'),
   l('t53', 'I promise I [will send|send|sent] you the slides tonight.', 'promise → will.', 'future'),
-  l('t54', 'I can\'t meet on Friday – I [am flying|fly|will have flown] to Madrid that morning.', 'arrangement → present continuous.', 'future'),
+  l('t54', 'I can\'t meet on Friday – I [am flying|have flown|will have flown] to Madrid that morning.', 'arrangement → present continuous.', 'future'),
   l('t55', 'By 2030, the company [will have reduced|reduces|is reducing] its emissions by 50%.', 'by + future time → future perfect.', 'future'),
   l('t56', 'The figures [didn\'t look|haven\'t looked|don\'t look] good last year.', 'last year → past simple.', 'past-simple'),
   l('t57', 'I [have been trying|try|tried] to reach the supplier since 9 a.m.', 'since + activity up to now → present perfect continuous.', 'present-perfect-continuous'),
   l('t58', 'How many units [have we sold|did we sell|do we sell] so far this month?', 'so far this month → present perfect.', 'present-perfect'),
   l('t59', 'The campaign was a success because we [had tested|have tested|test] it carefully beforehand.', 'earlier past action → past perfect.', 'past-perfect'),
   l('t60', 'Before Instagram became popular, brands [used to rely|use to rely|were used to rely] on print ads.', 'past habit → used to + base form.', 'used-to'),
-  l('t61', 'While I [was waiting|waited|have waited] for the train, I checked the presentation one more time.', 'while + action in progress → past continuous.', 'past-continuous'),
+  l('t61', 'While I [was waiting|am waiting|have waited] for the train, I checked the presentation one more time.', 'while + action in progress → past continuous.', 'past-continuous'),
   l('t62', 'We [have just signed|just have signed|have signed just] the contract with our new distributor.', 'just goes between have and the past participle.', 'present-perfect'),
-  l('t63', 'Our competitor [has already launched|already launched|is already launching] a similar product, so we need to act fast.', 'result relevant now (so we need to act) → present perfect.', 'present-perfect'),
+  l('t63', 'Our competitor [has already launched|had already launched|already launches] a similar product, so we need to act fast.', 'result relevant now (so we need to act) → present perfect.', 'present-perfect'),
   l('t64', 'I [will call|call|am calling] you when I [arrive|will arrive|am arriving] at the airport.', 'main clause will + time clause present.', 'future'),
 ];
 
@@ -482,22 +482,22 @@ const training: Aufgabe[] = [
 const korrektur: AufgabeFehler[] = [
   {
     id: 'k1', typ: 'fehler', frage: 'Status e-mail: find the 8 tense mistakes.',
-    text: 'Dear Ms. Bennett, I am writing to update you on Project LOOP. We {finish|finished|in February = finished time → past simple} the market research in February and {are receiving|have received|so far = result up to now → present perfect} 1,200 responses so far. At the moment, the design team {works|is working|at the moment → present continuous} on the key visuals. Unfortunately, our influencer partner {has canceled|canceled|last week = finished time → past simple} last week, so we {look|are looking|temporary activity now → present continuous} for a replacement. We know the agency well because we {work|have worked|since 2022 → present perfect} with them since 2022. The ad test will start on May 6 as planned. I will send you the final budget as soon as I {will get|get|time clause after as soon as → present simple} the figures from finance. If you {will have|have|if-clause → present simple} any questions, please let me know. Best regards, Julia',
+    text: 'Dear Ms. Bennett, I am writing to update you on Project LOOP. We {finish|finished|in February = finished time → past simple} the market research in February. Since then, we {are receiving|have received|since then = result up to now → present perfect} 1,200 pre-orders. At the moment, the design team {works|is working|at the moment → present continuous} on the key visuals. Unfortunately, our influencer partner {has canceled|canceled|last week = finished time → past simple} last week, so we {look|are looking|temporary activity now → present continuous} for a replacement. We know the agency well because we {work|have worked|since 2022 → present perfect} with them since 2022. The ad test will start on May 6 as planned. I will send you the final budget as soon as I {will get|get|time clause after as soon as → present simple} the figures from finance. If you {will have|have|if-clause → present simple} any questions, please let me know. Best regards, Julia',
     erklaerung: 'In a status e-mail: done → present perfect/past simple, in progress → present continuous, plans → future forms; after *as soon as/if* → present tense.', regel: regel('business'),
   },
   {
     id: 'k2', typ: 'fehler', frage: 'Company profile: find the 6 tense mistakes.',
-    text: 'GreenThread is a sustainable fashion brand from Linz. Two friends {have founded|founded|in 2016 = finished time → past simple} the company in 2016. Since then, GreenThread {grew|has grown|since then → present perfect} to 45 employees. Today the company {is selling|sells|permanent fact → present simple} its products in eight countries and {is owning|owns|own is a state verb} three flagship stores. Every collection {is containing|contains|contain is a state verb} only recycled materials. At the moment, the team {develops|is developing|at the moment → present continuous} a new line of outdoor jackets.',
+    text: 'GreenThread is a sustainable fashion brand from Linz. Two friends {have founded|founded|in 2016 = finished time → past simple} the company in 2016. Since then, GreenThread {grew|has grown|since then → present perfect} to 45 employees. Today the company {sold|sells|today, permanent fact → present simple} its products in eight countries and {is owning|owns|own is a state verb} three flagship stores. Every collection {is containing|contains|contain is a state verb} only recycled materials. At the moment, the team {develops|is developing|at the moment → present continuous} a new line of outdoor jackets.',
     erklaerung: 'Company profiles use the present simple for facts, the past simple for the history and the present perfect for achievements up to now.', regel: regel('business'),
   },
   {
     id: 'k3', typ: 'fehler', frage: 'Project story: find the 6 tense mistakes.',
-    text: 'Last year our team {has organized|organized|last year → past simple} a pop-up store in Vienna. We {were planning|had been planning|duration before a past event → past perfect continuous} the event for three months before it finally opened. On the first day, while we {decorated|were decorating|background action → past continuous} the shop window, the first customers already came in. By noon we {sold|had sold|before another past point (by noon) → past perfect} half of our stock. Unfortunately, it {is starting|started|past story → past simple} to rain in the afternoon, so fewer people came. In the end, the event {has been|was|finished event → past simple} a big success.',
+    text: 'Last year our team {has organized|organized|last year → past simple} a pop-up store in Vienna. We {were planning|had been planning|duration before a past event → past perfect continuous} the event for three months before it finally opened. On the first day, while we {decorate|were decorating|background action in a past story → past continuous} the shop window, the first customers already came in. By noon we {sold|had sold|before another past point (by noon) → past perfect} half of our stock. Unfortunately, it {is starting|started|past story → past simple} to rain in the afternoon, so fewer people came. In the end, the event {has been|was|finished event → past simple} a big success.',
     erklaerung: 'Stories: past simple for the main events, past continuous for background, past perfect for what happened before.', regel: regel('past-perfect'),
   },
   {
     id: 'k4', typ: 'fehler', frage: 'LinkedIn post: find the 6 tense mistakes.',
-    text: 'Exciting news! After two years at BrightAds, I {start|am starting|fixed arrangement → present continuous} a new position as Junior Brand Manager next month. I {work|have worked|duration up to now → present perfect} at BrightAds since 2023, and I have learned so much. Last year I {have managed|managed|last year → past simple} my first campaign. Before I joined BrightAds, I {have never written|had never written|before a past event → past perfect} a media plan. I {am believing|believe|believe is a state verb} that great teams make great campaigns. Thank you to everyone who {is supporting|has supported|up to now → present perfect} me on this journey!',
+    text: 'Exciting news! After two years at BrightAds, I {started|am starting|next month = future arrangement → present continuous} a new position as Junior Brand Manager next month. I {work|have worked|duration up to now → present perfect} at BrightAds since 2024, and I have learned so much. Last year I {have managed|managed|last year → past simple} my first campaign. Before I joined BrightAds, I {have never written|had never written|before a past event → past perfect} a media plan. I {am believing|believe|believe is a state verb} that great teams make great campaigns. Thank you to everyone who {had supported|has supported|support up to now → present perfect, not past perfect} me on this journey!',
     erklaerung: 'Personal updates combine many tenses – check each verb against its time expression.', regel: regel('kontraste'),
   },
 ];

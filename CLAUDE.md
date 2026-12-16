@@ -38,6 +38,7 @@ Screenshots and temporary files go to `qa-output/` (ignored by git).
 - Live: https://businessenglish.achatz-consulting.at/ (custom domain, Let's Encrypt certificate, also reachable via alexanderachatz87.github.io/english/).
 - If a deploy fails with "Deployment failed, try again later", a re-run of the same commit is often cancelled (deployment id = commit SHA) – push a new commit instead.
 - After pushing, verify the live bundle name matches `dist/assets/index-*.js`.
+- The workflow also builds the SCORM 1.2 package (`scorm/build.py`) and publishes it as `business-english-scorm.zip` on the site. Test SCORM changes with a mock LMS (window.API in a parent frame) before pushing.
 
 ## Privacy
 - Never put personal e-mail addresses or other personal data in files, prompts or requests to external services.
